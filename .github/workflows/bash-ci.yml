@@ -1,4 +1,26 @@
+name: Bash CI
 
+on:
+  push:
+    branches:
+      - BASH-CI
+    paths:
+      - 'hello.sh'
+
+jobs:
+  ci-bash:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Run Bash Syntax Check
+        run: |
+          find . -name "*.sh" -type f | while read -r script; do
+            echo "Checking $script..."
+            bash -n "$script"
+          done
 
 jobs:
   ci-bash:
