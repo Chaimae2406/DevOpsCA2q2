@@ -1,0 +1,533 @@
+    1  cd X00222190
+    2  pwd
+    3  git status
+    4  clear
+    5  git status
+    6  echo "TestingCA1" > test.txt
+    7  git status
+    8  git add test.txt
+    9  git commit -m "Added test file"
+   10  git push origin main
+   11  cd X00222190
+   12  git status
+   13  git config --global user.name "Chaimae2406"
+   14  git config --global user.email "x00222190@mytudublin.ie"​‌
+   15  git config --global --list
+   16  echo "TestingCA1 part2" > test.txt
+   17  git status
+   18  git add test.txt
+   19  git commit -m "Added test file"
+   20  clear
+   21  git status
+   22  clear
+   23  history
+   24  clear
+   25  ssh -T git@github.com
+   26  clear
+   27  git status
+   28  gh auth status
+   29  ssh -T git@github.com
+   30  git remote -v
+   31  clear
+   32  git clone pearse1104/CA1-CLOUD
+   33  git clone https://github.com/pearse1104/CA1-CLOUD.git
+   34  ls 
+   35  bash user.sh
+   36  ./ user.sh
+   37  git status 
+   38  ls 
+   39  bash test.txt
+   40  chaimae24_2006@cloudshell:~/X00222190$ git clone https://github.com/pearse1104/CA1-CLOUD.git
+   41  git clone https://github.com/pearse1104/CA1-CLOUD.git
+   42  ls
+   43  says i need to use bash user.sh to open a command
+   44  clear
+   45  cd CA1-CLOUD
+   46  ls 
+   47  bash user.sh
+   48  ls
+   49  git status 
+   50  pwd
+   51  ls
+   52  git status
+   53  cd ~/X00222190
+   54  git remote -v
+   55  git status
+   56  git add .
+   57  git commit -m "Add CA1 files"
+   58  git push origin main
+   59  git status
+   60  push the files on to cd ~/X00222190
+   61  git remote -v
+   62  cd ~/X00222190
+   63  git remote -v
+   64  git remote set-url origin git@github.com:Chaimae2406/devopsCA1cloud.git
+   65  git remote -v
+   66  git status
+   67  git add .
+   68  git commit -m "Add CA1 files"
+   69  git push -u origin main
+   70  git status
+   71  ls
+   72  git clone https://github.com/pearse1104/X00222190
+   73  cd ~/X00222190/CA1-CLOUD
+   74  git remote -v
+   75  git status
+   76  git remote set-url origin git@github.com:Chaimae2406/devopsCA1cloud.git
+   77  git remote -v
+   78  git add myID.txt
+   79  git status
+   80  git commit -m "added myID.txt"
+   81  git push -u origin main
+   82  git status
+   83  find ~ -name "user.sh"
+   84  ls
+   85  cp ~/Q1/user.sh ~/X00222190/CA1-CLOUD/
+   86  bash user.sh
+   87  git pull origin main --allow-unrelated-histories
+   88  :wq
+   89  git push -u origin main
+   90  git pull origin main --no-rebase --allow-unrelated-histories
+   91  git --version
+   92  gh --version
+   93  gh auth login
+   94  gh repo create lab9 --public
+   95  gh repo view lab9
+   96  gh label create EPIC --repo Chaimae2406/lab9 --color 7057ff --description "Epic issue"
+   97  gh label list --repo Chaimae2406/lab9
+   98  gh issue create --repo Chaimae2406/lab9 --title "do lab9" --body "Complete all tasks for Lab 9." --label EPIC
+   99  gh issue list --repo Chaimae2406/lab9
+  100  gh issue create   --repo Chaimae2406/lab9   --title "create validate-data script"   --body "Create a bash script that accepts a name and mobile number and validates their lengths."   --label enhancement   --assignee @me
+  101  gh label create enhancement --repo Chaimae2406/lab9 --color 84b6eb --description "Enhancement"
+  102  git clone https://github.com/Chaimae2406/lab9.git
+  103  cd lab9
+  104  pwd
+  105  nano validate-data.sh
+  106  chmod +x validate-data.sh
+  107  ./validate-data.sh Chaimae 1234567890
+  108  ./validate-data.sh Chaimaeabcdefghijkl4567890
+  109  ./validate-data.sh Chaimae 12345678901
+  110  .github/workflows/basictests.yml
+  111  ./validate-data.sh Chaimaeabcdefghijkl 1234567890
+  112  .github/workflows/basictests.yml
+  113  mkdir -p .github/workflows
+  114  nano .github/workflows/basictests.yml
+  115  ls -R
+  116  ls -la .github/workflows/
+  117  cat .github/workflows/basictests.yml
+  118  cat validate-data.sh
+  119  ls -la .github/workflows/
+  120  cat validate-data.sh
+  121  gh issue create   --repo Chaimae2406/lab9   --title "create yaml test script"   --body "Create the GitHub Actions workflow to run the three validation tests."   --label enhancement   --assignee @me
+  122  git add .
+  123  git commit -m "Add validation script and GitHub Actions workflow"
+  124  git branch -M main
+  125  git push -u origin main
+  126  ls -la .github/workflows/
+  127  gh issue create   --repo Chaimae2406/lab9   --title "create lab9 project view"   --body "Create a GitHub project called lab9 with one table view containing LABEL, TITLE and ASSIGNEE."   --label enhancement   --assignee @me
+  128  gh issue create   --repo Chaimae2406/lab9   --title "create test branch and update validation"   --body "Create a test branch, change the maximum name length to 20 and configure GitHub Actions to run on pushes to main and test."   --label enhancement   --assignee @me
+  129  git checkout -b test
+  130  nano validate-data.sh
+  131  ./validate-data.sh Chaimaeabcdefghijkl 1234567890
+  132  cd ~/lab9
+  133  git branch
+  134  nano .github/workflows/basictests.yml
+  135  cat validate-data.sh
+  136  git add .
+  137  git commit -m "Enable GitHub Actions on the  test branches"
+  138  git push -u origin test
+  139  ls -la
+  140  ls -la history
+  141  history > history.txt
+  142  ls -la history.txt
+  143  git branch
+  144  git add history.txt
+  145  git commit -m "Add lab9 command history"
+  146  git push origin test
+  147  git checkout main
+  148  git pull origin main
+  149  git merge test
+  150  git push origin main
+  151  gh issue close 1 --repo Chaimae2406/lab9
+  152  gh issue close 2 --repo Chaimae2406/lab9
+  153  gh issue close 3 --repo Chaimae2406/lab9
+  154  gh issue close 4 --repo Chaimae2406/lab9
+  155  gh issue close 5 --repo Chaimae2406/lab9
+  156  gh issue list --repo Chaimae2406/lab9 --state all
+  157  history > history.txt
+  158  ls -la history.txt
+  159  git status
+  160  cd lab9
+  161  ls
+  162  tar xvf doc.tar
+  163  ls
+  164  cd docker-bash
+  165  ls
+  166  cat Dockerfile
+  167  docker build -t bash .
+  168  cd ../docker-your-bash
+  169  ls
+  170  nano Dockerfile
+  171  docker build -t ur-bash .
+  172  nano Dockerfil
+  173  docker build -t ur-bash .
+  174  ls -l
+  175  nano Dockerfile
+  176  cat Dockerfile
+  177  docker build -t ur-bash .
+  178  docker run -t ur-bash
+  179  Welcome to Cloud Shell! Type "help" to get started.
+  180  To set your Cloud Platform project in this session use `gcloud config set project [PROJECT_ID]`.
+  181  You can view your projects by running `gcloud projects list`.
+  182  chaimae24_2006@cloudshell:~$ ls
+  183  devops  devopsProj  devopsWeek1-chai  doc.tar  hello.rb  lab9  mergeTest  README-cloudshell.txt  v1  v1-2  v2  v2-2  week2  X00222190
+  184  chaimae24_2006@cloudshell:~$ tar xvf doc.tar
+  185  docker-bash/
+  186  docker-bash/hellow.sh
+  187  docker-bash/dockerfile
+  188  docker-py2test/
+  189  docker-py2test/main.py
+  190  docker-py2test/dockerfile
+  191  docker-py3test/
+  192  docker-py3test/main.py
+  193  docker-your-bash/
+  194  docker-your-bash/urhellow.sh
+  195  chaimae24_2006@cloudshell:~$ ls
+  196  devops  devopsProj  devopsWeek1-chai  docker-bash  docker-py2test  docker-py3test  docker-your-bash  doc.tar  hello.rb  lab9  mergeTest  README-cloudshell.txt  v1  v1-2  v2  v2-2  week2  X00222190
+  197  chaimae24_2006@cloudshell:~$ cd docker-bash
+  198  chaimae24_2006@cloudshell:~/docker-bash$ ls
+  199  dockerfile  hellow.sh
+  200  chaimae24_2006@cloudshell:~/docker-bash$ cat Dockerfile
+  201  cat: Dockerfile: No such file or directory
+  202  chaimae24_2006@cloudshell:~/docker-bash$ docker build -t bash .
+  203  [+] Building 6.6s (7/7) FINISHED                                                                                                                                                                                                docker:default
+  204  chaimae24_2006@cloudshell:~/docker-bash$ cd ../docker-your-bash
+  205  chaimae24_2006@cloudshell:~/docker-your-bash$ ls
+  206  urhellow.sh
+  207  chaimae24_2006@cloudshell:~/docker-your-bash$ nano Dockerfile
+  208  chaimae24_2006@cloudshell:~/docker-your-bash$ docker build -t ur-bash .
+  209  [+] Building 0.6s (6/7)                                                                                                                                                                                                         docker:default
+  210  ------
+  211  Dockerfile:3
+  212  --------------------
+  213  ERROR: failed to build: failed to solve: failed to compute cache key: failed to calculate checksum of ref mdlsi2mgn9casamsvgrv6o8kx::40d0e758563f5oohayvxy38aw: "/urhello.sh": not found
+  214  chaimae24_2006@cloudshell:~/docker-your-bash$ nano Dockerfil
+  215  chaimae24_2006@cloudshell:~/docker-your-bash$ docker build -t ur-bash .
+  216  [+] Building 0.2s (6/7)                                                                                                                                                                                                         docker:default
+  217  Dockerfile:3
+  218  --------------------
+  219  ERROR: failed to build: failed to solve: failed to compute cache key: failed to calculate checksum of ref mdlsi2mgn9casamsvgrv6o8kx::mklay4zuhz2z4gerkcjpqlrck: "/urhello.sh": not found
+  220  chaimae24_2006@cloudshell:~/docker-your-bash$ ls -l
+  221  total 12
+  222  -rw-rw-r-- 1 chaimae24_2006 chaimae24_2006 83 Nov 20 11:11 Dockerfil
+  223  -rw-rw-r-- 1 chaimae24_2006 chaimae24_2006 80 Nov 20 11:09 Dockerfile
+  224  -rw-rw-r-- 1 chaimae24_2006 chaimae24_2006 33 Nov 14 17:42 urhellow.sh
+  225  chaimae24_2006@cloudshell:~/docker-your-bash$ nano Dockerfile
+  226  chaimae24_2006@cloudshell:~/docker-your-bash$ cat Dockerfile
+  227  FROM ubuntu
+  228  COPY urhellow.sh /
+  229  RUN chmod +x /urhellow.sh
+  230  CMD ["/urhellow.sh"]
+  231  chaimae24_2006@cloudshell:~/docker-your-bash$ docker build -t ur-bash .
+  232  [+] Building 7.0s (8/8) FINISHED                                                                                                                                                                                                docker:default
+  233  chaimae24_2006@cloudshell:~/docker-your-bash$ docker run -t ur-bash
+  234  exec /urhellow.sh: exec format error
+  235  chaimae24_2006@cloudshell:~/docker-your-bash$ 
+  236  xporting attestation manifest sha256:27d1f14c4d3ac365470ca50b6680f26dc278702ef3133ef557e1308071ed60e2                                                                                                                             0.0s
+  237  chaimae24_2006@cloudshell:~/docker-bash$ cd ../docker-your-bash
+  238  chaimae24_2006@cloudshell:~/docker-your-bash$ ls
+  239  urhellow.sh
+  240  chaimae24_2006@cloudshell:~/docker-your-bash$ nano Dockerfile
+  241  chaimae24_2006@cloudshell:~/docker-your-bash$ docker build -t ur-bash .
+  242  [+] Building 0.6s (6/7)                                                                                                                                                                                                         docker:default
+  243  ------
+  244  Dockerfile:3
+  245  --------------------
+  246  ERROR: failed to build: failed to solve: failed to compute cache key: failed to calculate checksum of ref mdlsi2mgn9casamsvgrv6o8kx::40d0e758563f5oohayvxy38aw: "/urhello.sh": not found
+  247  chaimae24_2006@cloudshell:~/docker-your-bash$ nano Dockerfil
+  248  chaimae24_2006@cloudshell:~/docker-your-bash$ docker build -t ur-bash .
+  249  [+] Building 0.2s (6/7)                                                                                                                                                                                                         docker:default
+  250  Dockerfile:3
+  251  --------------------
+  252  ERROR: failed to build: failed to solve: failed to compute cache key: failed to calculate checksum of ref mdlsi2mgn9casamsvgrv6o8kx::mklay4zuhz2z4gerkcjpqlrck: "/urhello.sh": not found
+  253  chaimae24_2006@cloudshell:~/docker-your-bash$ ls -l
+  254  total 12
+  255  -rw-rw-r-- 1 chaimae24_2006 chaimae24_2006 83 Nov 20 11:11 Dockerfil
+  256  -rw-rw-r-- 1 chaimae24_2006 chaimae24_2006 80 Nov 20 11:09 Dockerfile
+  257  -rw-rw-r-- 1 chaimae24_2006 chaimae24_2006 33 Nov 14 17:42 urhellow.sh
+  258  chaimae24_2006@cloudshell:~/docker-your-bash$ nano Dockerfile
+  259  chaimae24_2006@cloudshell:~/docker-your-bash$ cat Dockerfile
+  260  FROM ubuntu
+  261  COPY urhellow.sh /
+  262  RUN chmod +x /urhellow.sh
+  263  CMD ["/urhellow.sh"]
+  264  chaimae24_2006@cloudshell:~/docker-your-bash$ docker build -t ur-bash .
+  265  [+] Building 7.0s (8/8) FINISHED                                                                                                                                                                                                docker:default
+  266  chaimae24_2006@cloudshell:~/docker-your-bash$ docker run -t ur-bash
+  267  exec /urhellow.sh: exec format error
+  268  chaimae24_2006@cloudshell:~/docker-your-bash$ Welcome to Cloud Shell! Type "help" to get started.
+  269  To set your Cloud Platform project in this session use `gcloud config set project [PROJECT_ID]`.
+  270  chaimae24_2006@cloudshell:~/docker-bash$ cd ../docker-your-bash
+  271  chaimae24_2006@cloudshell:~/docker-your-bash$ ls
+  272  urhellow.sh
+  273  chaimae24_2006@cloudshell:~/docker-your-bash$ nano Dockerfile
+  274  chaimae24_2006@cloudshell:~/docker-your-bash$ docker build -t ur-bash .
+  275  [+] Building 0.6s (6/7)                                                                                                                                                                                                         docker:default
+  276  chaimae24_2006@cloudshell:~/docker-your-bash$ docker run -t ur-bash                                                                                                                                                                       2.4s
+  277  -bash: Welcome: command not found
+  278  WARNING: INVALID_ARGUMENT: Request contains an invalid argument.
+  279  Are you sure you wish to set property [core/project] to [PROJECT_ID]?
+  280  Do you want to continue (Y/n)?  
+  281  ERROR: (gcloud.config.set) The project property must be set to a valid project ID, [[PROJECT_ID]] is not a valid project ID.
+  282  To set your project, run:
+  283  or to unset it, run:
+  284  -bash: To: command not found
+  285  -bash: You: command not found
+  286  -bash: chaimae24_2006@cloudshell:~$: command not found
+  287  -bash: devops: command not found
+  288  -bash: chaimae24_2006@cloudshell:~$: command not found
+  289  -bash: docker-bash/: No such file or directory
+  290  -bash: docker-bash/hellow.sh: No such file or directory
+  291  -bash: docker-bash/dockerfile: No such file or directory
+  292  -bash: docker-py2test/: No such file or directory
+  293  -bash: docker-py2test/main.py: No such file or directory
+  294  -bash: docker-py2test/dockerfile: No such file or directory
+  295  -bash: docker-py3test/: No such file or directory
+  296  -bash: docker-py3test/main.py: No such file or directory
+  297  -bash: docker-your-bash/: No such file or directory
+  298  -bash: docker-your-bash/urhellow.sh: No such file or directory
+  299  -bash: chaimae24_2006@cloudshell:~$: command not found
+  300  -bash: devops: command not found
+  301  -bash: chaimae24_2006@cloudshell:~$: command not found
+  302  -bash: chaimae24_2006@cloudshell:~/docker-bash$: No such file or directory
+  303  -bash: dockerfile: command not found
+  304  -bash: chaimae24_2006@cloudshell:~/docker-bash$: No such file or directory
+  305  -bash: cat:: command not found
+  306  -bash: chaimae24_2006@cloudshell:~/docker-bash$: No such file or directory
+  307  -bash: syntax error near unexpected token `('
+  308  -bash: =: command not found
+  309  -bash: =: command not found
+  310  -bash: =: command not found
+  311  -bash: =: command not found
+  312  -bash: =: command not found
+  313  -bash: =: command not found
+  314  -bash: =: command not found
+  315  -bash: [1/2]: No such file or directory
+  316  -bash: =: command not found
+  317  -bash: =: command not found
+  318  -bash: =: command not found
+  319  -bash: [2/2]: No such file or directory
+  320  -bash: =: command not found
+  321  -bash: =: command not found
+  322  -bash: =: command not found
+  323  -bash: =: command not found
+  324  -bash: =: command not found
+  325  -bash: =: command not found
+  326  -bash: =: command not found
+  327  -bash: =: command not found
+  328  -bash: chaimae24_2006@cloudshell:~/docker-bash$: No such file or directory
+  329  -bash: chaimae24_2006@cloudshell:~/docker-your-bash$: No such file or directory
+  330  -bash: urhellow.sh: command not found
+  331  -bash: chaimae24_2006@cloudshell:~/docker-your-bash$: No such file or directory
+  332  -bash: chaimae24_2006@cloudshell:~/docker-your-bash$: No such file or directory
+  333  -bash: syntax error near unexpected token `('
+  334  -bash: =: command not found
+  335  -bash: [1/3]: No such file or directory
+  336  -bash: =: command not found
+  337  -bash: ------: command not found
+  338  -bash: [2/3]: No such file or directory
+  339  -bash: ------: command not found
+  340  -bash: Dockerfile:3: command not found
+  341  -bash: --------------------: command not found
+  342  -bash: FROM: command not found
+  343  -bash: 1: command not found
+  344  -bash: syntax error near unexpected token `>'
+  345  -bash: 5: command not found
+  346  -bash: RUN: command not found
+  347  -bash: 4: command not found
+  348  -bash: --------------------: command not found
+  349  -bash: ERROR:: command not found
+  350  -bash: chaimae24_2006@cloudshell:~/docker-your-bash$: No such file or directory
+  351  -bash: chaimae24_2006@cloudshell:~/docker-your-bash$: No such file or directory
+  352  -bash: syntax error near unexpected token `('
+  353  -bash: =: command not found
+  354  -bash: [1/3]: No such file or directory
+  355  -bash: =: command not found
+  356  -bash: Dockerfile:3: command not found
+  357  -bash: --------------------: command not found
+  358  -bash: FROM: command not found
+  359  -bash: 1: command not found
+  360  -bash: syntax error near unexpected token `>'
+  361  -bash: 5: command not found
+  362  -bash: 4: command not found
+  363  -bash: RUN: command not found
+  364  -bash: --------------------: command not found
+  365  -bash: ERROR:: command not found
+  366  -bash: chaimae24_2006@cloudshell:~/docker-your-bash$: No such file or directory
+  367  -bash: total: command not found
+  368  -bash: -rw-rw-r--: command not found
+  369  -bash: -rw-rw-r--: command not found
+  370  -bash: -rw-rw-r--: command not found
+  371  -bash: chaimae24_2006@cloudshell:~/docker-your-bash$: No such file or directory
+  372  -bash: chaimae24_2006@cloudshell:~/docker-your-bash$: No such file or directory
+  373  -bash: FROM: command not found
+  374  -bash: COPY: command not found
+  375  -bash: RUN: command not found
+  376  -bash: CMD: command not found
+  377  -bash: chaimae24_2006@cloudshell:~/docker-your-bash$: No such file or directory
+  378  -bash: syntax error near unexpected token `('
+  379  -bash: =: command not found
+  380  -bash: [1/3]: No such file or directory
+  381  -bash: =: command not found
+  382  -bash: [2/3]: No such file or directory
+  383  -bash: [3/3]: No such file or directory
+  384  -bash: =: command not found
+  385  -bash: chaimae24_2006@cloudshell:~/docker-your-bash$: No such file or directory
+  386  -bash: /urhellow.sh:: No such file or directory
+  387  -bash: chaimae24_2006@cloudshell:~/docker-your-bash$: No such file or directory
+  388  chaimae24_2006@cloudshell:~/docker-your-bash$ 
+  389  chaimae24_2006@cloudshell:~/docker-your-bash$ cat urhellow.sh
+  390  ls
+  391  cd ~/docker-your-bash
+  392  ls -l
+  393  rm "=" CANCELED ERROR exporting extracting "[internal]" naming resolve transferring unpacking
+  394  ls -l
+  395  rm sha256:*
+  396  ls -l
+  397  rm Dockerfile Dockerfil
+  398  ls -l
+  399  cat urhellow.sh
+  400  nano urhellow.sh
+  401  cat urhellow.sh
+  402  nano Dockerfile
+  403  cat Dockerfile
+  404  docker build -t ur-bash .
+  405  docker run -t ur-bash
+  406  cd ~/docker-py2test
+  407  ls
+  408  cat dockerfile
+  409  cat main.py
+  410  nano main.py
+  411  docker build -t py2test .
+  412  docker run py2test
+  413  cd ~/docker-py3test
+  414  ls
+  415  cat main.py
+  416  nano main.py
+  417  nano Dockerfile
+  418  docker build -t py3test .
+  419  docker run py3test
+  420  docker images
+  421  docker ps -a
+  422  docker run -it --name ubuntu1 ubuntu bash
+  423  docker run -it --name fedora1 fedora bash
+  424  docker run -it --name debian1 debian bash
+  425  cd .
+  426  cd ~
+  427  history
+  428  ls -la
+  429  git status
+  430  mkdir DevOpsCA2q1 && cd DevOpsCA2q1
+  431  git init -b main
+  432  pwd
+  433  git status
+  434  ls
+  435  ls 
+  436  ls
+  437  ls -la
+  438  cd devops_ca2_complete_master_reference_mock_exam_guide.txt
+  439  cat devops_ca2_complete_master_reference_mock_exam_guide.txt
+  440  clear
+  441  history
+  442  cat devops_ca2_complete_master_reference_mock_exam_guide.txt
+  443  clear
+  444  cat devops_ca2_complete_master_reference_mock_exam_guide.txt
+  445  clear
+  446  gcloud auth list
+  447  gcloud builds connections list --region=us-central1
+  448  gh auth status
+  449  cat devops_ca2_complete_master_reference_mock_exam_guide.txt
+  450  git repo clone pearse1104/DevOpsCA2q1
+  451  git --help
+  452  clear
+  453  gh repo clone pearse1104/DevOpsCA2q1
+  454  gh repo create DevOpsCA2q1 --public --clone
+  455  cd devopsCA2q1
+  456  ls -la
+  457  git remote -v
+  458  git remote remove origin
+  459  git remote add origin https://github.com/Chaimae2406/DevOpsCA2q1.git
+  460  cd cicd.yml
+  461  cat cicd.yml
+  462  cat index.html
+  463  cp given/index.html DevOpsCA2q1/ .github/workflows/
+  464  mkdir -p .github/workflows
+  465  mv cicd.yml .github/workflows/
+  466  cp given/index.html DevOpsCA2q1/ .github/workflows/
+  467  find .
+  468  nano .github/workflows/cicd.yml
+  469  clear
+  470  cp given/cicd DevOpsCA2q1/.github/workflows/
+  471  cd DevOpsCA2q1
+  472  git add .
+  473  git commit -m "add files and move yml"
+  474  git push origin main
+  475  echon "" >> index.html
+  476  echo "" >> index.html
+  477  git commit -am "test CICD"
+  478  git push origin main
+  479  whoami > Me.txt
+  480  history
+  481  clear
+  482  cat me.txt
+  483  history > history.txt
+  484  git add me.txt history.txt
+  485  git add Me.txt history.txt
+  486  git commit -m "add me + history"
+  487  git push orgin main
+  488  git push origin main
+  489  nano cicd.yml
+  490  cat cicd.yml
+  491  cd ~
+  492  gh repo clone pearse1104/DevOpsCA2q2
+  493  cd DevOpsCA2q2
+  494  cd devopsCA2q2
+  495  ls -la
+  496  cat hello.sh
+  497  cat bash-ci.yml
+  498  gh repo create DevOpsCA2q2 --public
+  499  git remote remove origin
+  500  git remote add origin https://github.com/Chaimae2406/DevOpsCA2q2.git
+  501  echo "ca2 bash CI cloud from Pearse"
+  502  bash hello.sh
+  503  nano hello.sh
+  504  git add .
+  505  git commit -m "Configure Q2 workflow"
+  506  git push -u origin main
+  507  echo "# test" >> hello.sh
+  508  git add hello.sh
+  509  git commit -m "Test workflow"
+  510  git push
+  511  git checkout -b BASH-CI
+  512  nano .github/workflows/bash-ci.yml
+  513  git checkout -b BASH-CI
+  514  git branch
+  515  cat .github/workflows/bash-ci.yml
+  516  find . -name "bash-ci.yml"
+  517  mkdir -p .github/workflows
+  518  mv bash-ci.yml .github/workflows/
+  519  find . -name "bash-ci.yml"
+  520  nano .github/workflows/bash-ci.yml
+  521  git add .
+  522  git commit -m "Move workflow and configure BASH-CI branch"
+  523  git push -u origin BASH-CI
+  524  git add .
+  525  git commit -m "Move workflow and configure BASH-CI branch"
+  526  git push -u origin BASH-CI
+  527  echo "# branch test" >> hello.sh
+  528  git add hello.sh
+  529  git commit -m "Test BASH-CI workflow"
+  530  git push
+  531  gh run list
+  532  whoami > me.txt
+  533  history > history.txt
